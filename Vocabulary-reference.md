@@ -102,6 +102,19 @@ A property that allows to specify the *child level* component in a  `qb4o:Hierar
 
 A property that allows to specify the *parent level* component in a `qb4o:HierarchyStep`
 
+#Rollup relationships
+
+### RollupProperty
+
+**Class:** `qb4o:RollupProperty` **rdf:type** `owl:TransitiveProperty`
+
+The class of properties which represent the rollup relationships.
+
+### rollup
+
+**Property:** `qb4o:rollup ( qb4o:HierarchyStep -> qb4o:RollupProperty )`
+
+Indicates the predicate that implements the rollup relationship in a hierarchy step.
 
 # Aggregate Functions
 
