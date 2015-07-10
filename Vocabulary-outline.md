@@ -1,6 +1,6 @@
-The following picture shows classes, properties and instances in the QB4OLAP vocabulary (grey background, *qb4o* prefix). Classes and properties from QB are also included (white background, *qb* prefix). Classes in external vocabularies are depicted in light gray font.
+The following picture shows classes, properties and instances in the QB4OLAP vocabulary (grey background, *qb4o* prefix) corresponding to QB4OLAP version 1.3. For older versions of the vocabulary refer to diagram files available [here](https://github.com/lorenae/qb4olap/tree/master/diagrams).
 
-Arrows are used to represent the range and domain of properties. The label next to each arrow shows the name of the property. Items in italics represent class instances, and a full diamond is used to connect dimension instances with the class they belong to. White triangles are used to represent *rdfs:subClassOf* relationships.
+Classes and properties from QB are also included (white background, *qb* prefix). Classes in external vocabularies are depicted in light gray font. Arrows are used to represent the range and domain of properties. The label next to each arrow shows the name of the property. Class instances are represented in ovals, and a dashed line is used to connect dimension instances with the class they belong to. White triangles are used to represent *rdfs:subClassOf* relationships.
 
 ![QB4OLAP version 1.3](https://raw.githubusercontent.com/lorenae/qb4olap/master/diagrams/qb4olap.1.3_web.png)
 
