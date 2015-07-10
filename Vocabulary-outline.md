@@ -2,7 +2,7 @@ The following picture shows classes, properties and instances in the QB4OLAP voc
 
 Arrows are used to represent the range and domain of properties. The label next to each arrow shows the name of the property. Items in italics represent class instances, and a full diamond is used to connect dimension instances with the class they belong to. White triangles are used to represent *rdfs:subClassOf* relationships.
 
-![QB4OLAP version 1.3](https://github.com/lorenae/qb4olap/blob/master/diagrams/qb4olap.1.3_web)
+![QB4OLAP version 1.3](https://raw.githubusercontent.com/lorenae/qb4olap/master/diagrams/qb4olap.1.3_web.png)
 
 
 ## Vocabulary index
