@@ -55,6 +55,7 @@ Classes:
 [qb4o:LevelAttribute](Vocabulary-reference#LevelAttribute)
 [qb4o:LevelMember](Vocabulary-reference#LevelMember)
 [qb4o:LevelProperty](Vocabulary-reference#LevelProperty)
+[qb4o:RollupProperty](Vocabulary-reference#RollupProperty)
 
 Properties:        
 [qb4o:aggregateFunction](Vocabulary-reference#aggregateFunction)
@@ -71,6 +72,7 @@ Properties:
 [qb4o:memberOf](Vocabulary-reference#memberOf)
 [qb4o:parentLevel](Vocabulary-reference#parentLevel)
 [qb4o:pcCardinality](Vocabulary-reference#pcCardinality)
+[qb4o:rollup](Vocabulary-reference#rollup)
 
 Instances:                   
 [qb4o:Sum](Vocabulary-reference#Sum)
