@@ -1,0 +1,6 @@
+# Conference Papers
+
+  1. Etcheverry, L., Vaisman, A., Zimanyi, E.: *Modeling and Querying Data Warehouses on the Semantic Web using QB4OLAP*. In Bellatreche, L., Mohania, M., eds.: Proceedings of the 16th International Conference on Data Warehousing and Knowledge Discovery, DaWak 2014,  LNCS, Munich, Germany (September 2014)[(link)](http://link.springer.com/chapter/10.1007%2F978-3-319-10160-6_5)
+  1. Bouza, M. Elliot, B. Etcheverry, L., Vaisman, A.: Publishing and querying government multidimensional data using QB4OLAP. In Proc. of 9th Latin American Web Congress (LA-Web) 2014, Ouro Preto, Brazil (October 2014)
+  1. Etcheverry, L., Vaisman, A.: *QB4OLAP: A vocabulary for OLAP cubes on the semantic web*. In Sequeda, J., Harth, A., Hartig, O., eds.: Proceedings of the Third International Workshop on Consuming Linked Data, COLD2012. CEUR Workshop Proceedings 905, Boston, Massachussets, USA, CEUR-WS.org (November 2012) [(link)](http://ceur-ws.org/Vol-905/)
+  1. Etcheverry, L., Vaisman, A.: *Enhancing OLAP analysis with web cubes*. In Simperl, E., Cimiano, P., Polleres, A., Corcho, O., Presutti, V.,eds.: Proceedings of the 9th Extended Semantic Web Conference, ESWC2012. LNCS 7295, Heraklion, Crete, Greece, Springer (May 2012)  469--483 [(link)](http://link.springer.com/chapter/10.1007%2F978-3-642-30284-8_38)
