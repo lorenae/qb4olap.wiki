@@ -2,7 +2,7 @@ The following picture shows classes, properties and instances in the QB4OLAP voc
 
 We follow a graphical notation similar to the one used to represent [QB vocabulary] (http://www.w3.org/TR/vocab-data-cube/#outline). Classes and properties from QB are also included (white background, *qb* prefix). Classes in external vocabularies are depicted in light gray font. Arrows are used to represent the range and domain of properties. The label next to each arrow shows the name of the property. Class instances are represented in ovals, and a dashed line is used to connect dimension instances with the class they belong to. White triangles are used to represent *rdfs:subClassOf* relationships.
 
-![QB4OLAP version 1.3]()
+![QB4OLAP version 1.3](https://raw.githubusercontent.com/lorenae/qb4olap/master/diagrams/qb4olap.1.3_web.png)
 
 
 ## Vocabulary index
